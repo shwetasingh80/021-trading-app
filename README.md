@@ -1,3 +1,5 @@
+#The demo screen rec. link- https://drive.google.com/file/d/19gvaPKxcI3_i7Dx248XuSRww-O6oAwbH/view?usp=drivesdk
+
 # 021 Trading App — Flutter Assignment
 
 A simulated NSE equity trading application built in Flutter featuring live streaming prices (including 50+ ticks/sec stress handling), persistent multi-watchlists with drag reordering, a real-time Buy/Sell order ticket with exact integer-paise math, and a live P&L holdings portfolio.
